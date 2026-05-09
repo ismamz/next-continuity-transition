@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "gsap": "^3.12.5",
-    "next": "15.0.3",
+    "next": "15.0.7",
     "next-transition-router": "^0.2.5",
     "react": "19.0.0-rc-66855b96-20241106",
     "react-dom": "19.0.0-rc-66855b96-20241106"
